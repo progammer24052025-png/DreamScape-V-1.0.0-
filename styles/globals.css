@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Theme tokens kept for the Tailwind colour palette */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.6%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.6%;
+    --primary: 220 90% 56%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 280 85% 60%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 84% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 220 90% 56%;
+
+    --radius: 0.5rem;
+
+    /* Dream palette */
+    --dream-blue: #6b9dff;
+    --moon-purple: #8e7cff;
+    --cloud-white: #f8faff;
+    --star-gold: #ffd966;
+    --forest-green: #7cc576;
+    --rose-glow: #ffb5d5;
+    --ocean-cyan: #7fe7ff;
+  }
+
+  .dark {
+    --background: 0 0% 3.6%;
+    --foreground: 0 0% 98.2%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98.2%;
+    --primary: 220 90% 56%;
+    --primary-foreground: 0 0% 3.6%;
+    --secondary: 280 85% 65%;
+    --secondary-foreground: 0 0% 3.6%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 84% 60%;
+    --accent-foreground: 0 0% 3.6%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 3.6%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 220 90% 56%;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+}

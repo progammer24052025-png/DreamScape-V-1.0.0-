@@ -1,0 +1,127 @@
+/* CSS Variables for DreamScape Design System */
+
+:root {
+  /* Spacing System (8px base) */
+  --spacing-xs: 0.25rem; /* 4px */
+  --spacing-sm: 0.5rem; /* 8px */
+  --spacing-md: 1rem; /* 16px */
+  --spacing-lg: 1.5rem; /* 24px */
+  --spacing-xl: 2rem; /* 32px */
+  --spacing-2xl: 3rem; /* 48px */
+  --spacing-3xl: 4rem; /* 64px */
+
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Line Heights */
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  --line-height-loose: 2;
+
+  /* Z-Index Stack */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Shadow System */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-base: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-glow: 0 0 20px rgba(107, 157, 255, 0.3);
+
+  /* Border Radius */
+  --radius-none: 0;
+  --radius-sm: 0.25rem;
+  --radius-base: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Colors - Dream Palette */
+  --color-dream-blue: #6b9dff;
+  --color-dream-blue-light: #a8c5ff;
+  --color-dream-blue-dark: #4a7fd4;
+
+  --color-moon-purple: #8e7cff;
+  --color-moon-purple-light: #b8a8ff;
+  --color-moon-purple-dark: #5d49d0;
+
+  --color-cloud-white: #f8faff;
+  --color-cloud-white-dark: #e8ebf5;
+
+  --color-star-gold: #ffd966;
+  --color-star-gold-light: #ffe699;
+  --color-star-gold-dark: #d9b533;
+
+  --color-forest-green: #7cc576;
+  --color-forest-green-light: #a8dba8;
+  --color-forest-green-dark: #5a9f54;
+
+  --color-rose-glow: #ffb5d5;
+  --color-rose-glow-light: #ffd0e0;
+  --color-rose-glow-dark: #ff7ca3;
+
+  --color-ocean-cyan: #7fe7ff;
+  --color-ocean-cyan-light: #b3f4ff;
+  --color-ocean-cyan-dark: #4dd9ff;
+
+  /* Semantic Colors */
+  --color-success: var(--color-forest-green);
+  --color-warning: var(--color-star-gold);
+  --color-error: #ff6b9d;
+  --color-info: var(--color-dream-blue);
+
+  /* Opacity */
+  --opacity-0: 0;
+  --opacity-5: 0.05;
+  --opacity-10: 0.1;
+  --opacity-20: 0.2;
+  --opacity-30: 0.3;
+  --opacity-40: 0.4;
+  --opacity-50: 0.5;
+  --opacity-60: 0.6;
+  --opacity-70: 0.7;
+  --opacity-80: 0.8;
+  --opacity-90: 0.9;
+  --opacity-100: 1;
+
+  /* Blur */
+  --blur-sm: blur(2px);
+  --blur-base: blur(4px);
+  --blur-md: blur(8px);
+  --blur-lg: blur(12px);
+  --blur-xl: blur(20px);
+}
+
+.dark {
+  /* Dark mode specific overrides */
+  --shadow-glow: 0 0 20px rgba(142, 124, 255, 0.3);
+}
